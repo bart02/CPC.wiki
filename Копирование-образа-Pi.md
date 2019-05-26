@@ -31,3 +31,6 @@ sudo dd if=/dev/sdd of=image_name.img bs=4M count=7000
 
 ## Дисклеймер
 **ВОЗМОЖНА ПОТЕРЯ ДАННЫХ!** Всё, что вы делаете, делаете на свой страх и риск! Автор и переводчик данного руководства не несет ответственности за последствия
+
+_Оригинал: http://www.knight-of-pi.org/how-to-shrink-raspberry-pi-sd-card-images-with-gparted-and-dd/_  
+_Перевод: [@bart02](https://github.com/bart02)_
